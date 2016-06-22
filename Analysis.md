@@ -1,7 +1,7 @@
 # Validate.js
 http://validatejs.org/
 * Allowes empty values: undefined, null, '' (also string with spaces only), [], {}; you can change this behaviour
-* Converts string to number (by default)
+* `numericality` validator by default converts strings to number
 * Don't allow incorrect type
 * Custom messages
 
