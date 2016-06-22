@@ -1,6 +1,6 @@
 # Validate.js
 http://validatejs.org/
-* Allowes empty values
+* Allowes empty values: undefined, null, '' (also string with spaces only), [], {} 
 * Converts string to number (by default)
 * Don't allow incorrect type
 * Custom messages
