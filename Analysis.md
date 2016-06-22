@@ -1,19 +1,24 @@
-/* Validate.js */
-//Docs: http://validatejs.org/
-//Allowes empty values
-//Converts string to number (by default)
-//Don't allow incorrect type
-//Custom messages
+# Validate.js
+http://validatejs.org/
+* Allowes empty values
+* Converts string to number (by default)
+* Don't allow incorrect type
+* Custom messages
 
+```js
 //grouped (default)
 {
     "username": ["Username can't be blank"],
     "password": ["Password must be at least 6 characters"]
 }
+```
 
+```js
 //flat
 ["Username 'nicklas' is not allowed", "Password must be at least 6 characters"]
+```
 
+```js
 //detailed
 {
     "attribute": "username",
@@ -34,35 +39,38 @@
   },
   {...}
 }
+```
 
+# Ruby on Rails
+http://guides.rubyonrails.org/active_record_validations.html
+* Allowes empty if `allow_blank`, `allow_nil` are enabled
+* Conditional Validation `validates :card_number, presence: true, if:/unless: :paid_with_card?`
+* Custom messages
 
-/* Ruby on Rails validators */
-//Docs: http://guides.rubyonrails.org/active_record_validations.html
-//Allowes empty if `allow_blank`, `allow_nil` are enabled
-//Conditional Validation `validates :card_number, presence: true, if:/unless: :paid_with_card?`
-//Custom messages
-
+```rb
 //person.errors[:name]
 ["can't be blank", "is too short (minimum is 3 characters)"]
+```
 
+# Zend Framework 2
+http://framework.zend.com/manual/current/en/index.html#zend-validator
+* Converts string to number
+* Translating messages $validator->setTranslator($translate);
+* setAllowEmpty(true) for skip validators if value is empty
 
-/* Zend 2 validators */
-//Docs: http://framework.zend.com/manual/current/en/index.html#zend-validator
-//Converts string to number
-//Translating messages $validator->setTranslator($translate);
-//setAllowEmpty(true) for skip validators if value is empty
-
+```php
 //$valid->isValid($value);
 true/false
 
 //$validator->getMessages()
 ["The string 'word' is too short; it must be at least 8 characters"]
+```
 
+# Simfony 2
+http://symfony.com/doc/current/book/validation.html
+* Allowes empty values (null, '') for length min
 
-/* Simfony 2*/
-//Docs: http://symfony.com/doc/current/book/validation.html
-//Allowes empty values (null, '') for length min
-
+```php
 //(string) $errors; //for debugging
 'The violation message'
 
@@ -79,12 +87,13 @@ true/false
     constraint: 'The constraint whose validation caused the violation',
     cause: 'The cause of the violation'
 }, {...}]
+```
 
+# Bean validation (Java)
+http://docs.jboss.org/hibernate/beanvalidation/spec/1.1/api/
+* null element is valid for many validators
 
-/* bean validation (Java)*/
-//Docs: http://docs.jboss.org/hibernate/beanvalidation/spec/1.1/api/
-//null element is valid for many validators
-
+```java
 //returns
 {
     value: 'value',
@@ -95,10 +104,12 @@ true/false
 
 //returns [] in .list validators
 [{...}, ...]
+```
 
+# GitHub API
+Docs: https://developer.github.com/v3/#client-errors
 
-/* GitHub API */
-//Docs: https://developer.github.com/v3/#client-errors
+```
 HTTP/1.1 422 Unprocessable Entity
 Content-Length: 149
 
@@ -112,10 +123,12 @@ Content-Length: 149
     }
   ]
 }
+```
 
+# Google drive API
+https://developers.google.com/drive/v3/web/handle-errors
 
-/* Google drive API */
-//Docs: https://developers.google.com/drive/v3/web/handle-errors
+```
 {
   "error": {
     "errors": [
@@ -129,3 +142,4 @@ Content-Length: 149
     "message": "Bad Request"
   }
 }
+```
