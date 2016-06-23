@@ -1,7 +1,10 @@
-Welcome to the common-validators wiki!
+1. What should be the strict (==/===) default setting for min, max, equal etc. validators
+
+
+====
 
 - comparedValue
-- arg
+- **arg**
 - argument
 - target
 
