@@ -58,6 +58,7 @@ person.errors[:name]
 
 # Zend Framework 2
 http://framework.zend.com/manual/current/en/index.html#zend-validator
+* Zend\Validator\NotEmpty validator
 * Converts string to number
 * Translating messages $validator->setTranslator($translate);
 * setAllowEmpty(true) for skip validators if value is empty
