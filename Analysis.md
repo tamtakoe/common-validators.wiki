@@ -68,7 +68,7 @@ http://framework.zend.com/manual/current/en/index.html#zend-validator
 true/false
 
 // $validator->getMessages()
-['stringLengthTooShort' => 'The string 'word' is too short; it must be at least 8 characters']
+["stringLengthTooShort" => "The string 'word' is too short; it must be at least 8 characters"]
 ```
 
 # Simfony 2
