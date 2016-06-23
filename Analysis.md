@@ -5,6 +5,7 @@ http://validatejs.org/
 * `numericality` validator by default converts strings to number
 * Custom error messages
 * Multiple error formats
+* ? Validators order
 
 ```js
 //grouped (default)
@@ -47,6 +48,7 @@ http://guides.rubyonrails.org/active_record_validations.html
 * Allowes empty if `allow_blank`, `allow_nil` are enabled. Blank values are false, '', ' ' (whitespace string), nil, [], and {}. http://api.rubyonrails.org/v4.2/classes/Object.html#method-i-blank-3F
 * Conditional Validation `validates :card_number, presence: true, if:/unless: :paid_with_card?`
 * Custom messages
+* ? Validators order
 
 ```rb
 person.errors.messages
@@ -62,6 +64,7 @@ http://framework.zend.com/manual/current/en/index.html#zend-validator
 * Converts string to number
 * Translating messages $validator->setTranslator($translate);
 * setAllowEmpty(true) for skip validators if value is empty
+* You can specify validators order in array
 
 ```php
 // $validator->isValid($value);
@@ -74,6 +77,7 @@ true/false
 # Simfony 2
 http://symfony.com/doc/current/book/validation.html
 * Allowes empty values (null, '') for length min
+* ? Validators order
 
 ```php
 //(string) $errors; //for debugging
