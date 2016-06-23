@@ -1,4 +1,4 @@
-- [ ] Do we need to specify validators order?
+- [ ] Do we want sometimes to specify validators order?
 
 ====
 
