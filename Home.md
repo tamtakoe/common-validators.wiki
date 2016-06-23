@@ -1,5 +1,4 @@
-- [ ] Do we need sometimes to specify validators order?
-
+- [ ] Do we need sometimes to specify validators order? Should we break validation chain if some validation fails?
 ====
 
 - [ ] Which validators should be in library?
