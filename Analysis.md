@@ -49,8 +49,11 @@ http://guides.rubyonrails.org/active_record_validations.html
 * Custom messages
 
 ```rb
-//person.errors[:name]
-["can't be blank", "is too short (minimum is 3 characters)"]
+person.errors.messages
+ # => {:name=>["can't be blank", "is too short (minimum is 3 characters)"]}
+
+person.errors[:name]
+ # => ["can't be blank", "is too short (minimum is 3 characters)"]
 ```
 
 # Zend Framework 2
