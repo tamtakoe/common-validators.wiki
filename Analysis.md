@@ -58,7 +58,7 @@ person.errors[:name]
 
 # Zend Framework 2
 http://framework.zend.com/manual/current/en/index.html#zend-validator
-* Zend\Validator\NotEmpty validator
+* Zend\Validator\NotEmpty validator (you can change behaviour http://framework.zend.com/manual/current/en/modules/zend.validator.not-empty.html#zend-validator-notempty-types)
 * Converts string to number
 * Translating messages $validator->setTranslator($translate);
 * setAllowEmpty(true) for skip validators if value is empty
@@ -68,7 +68,7 @@ http://framework.zend.com/manual/current/en/index.html#zend-validator
 true/false
 
 // $validator->getMessages()
-["The string 'word' is too short; it must be at least 8 characters"]
+['stringLengthTooShort' => 'The string 'word' is too short; it must be at least 8 characters']
 ```
 
 # Simfony 2
