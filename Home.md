@@ -1,3 +1,7 @@
+- [ ] Which validators should be in library?
+
+====
+
 - [ ] Whether the validator to validate the empty/not exists value?
 
 ====
