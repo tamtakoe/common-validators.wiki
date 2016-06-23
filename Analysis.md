@@ -63,7 +63,7 @@ http://framework.zend.com/manual/current/en/index.html#zend-validator
 * setAllowEmpty(true) for skip validators if value is empty
 
 ```php
-//$valid->isValid($value);
+// $validator->isValid($value);
 true/false
 
 //$validator->getMessages()
