@@ -1,3 +1,7 @@
+- [ ] Do we need to specify validators order?
+
+====
+
 - [ ] Which validators should be in library?
 
 ====
