@@ -1,3 +1,15 @@
+- [ ] Whether the validator to validate the empty/not exists value?
+
+====
+
+- [ ] Whether the validator to validate the value is not a suitable type?
+
+====
+
+- [ ] How to validate incorrect type/empty values in other validators (use this.validatorName or [validator1, validator2] format)
+
+====
+
 - [ ] What should be the strict (==/===) default setting for min, max, equal etc. validators?
 
 ====
