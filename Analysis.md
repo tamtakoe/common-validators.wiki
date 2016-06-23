@@ -64,7 +64,7 @@ http://framework.zend.com/manual/current/en/index.html#zend-validator
 * Converts string to number
 * Translating messages $validator->setTranslator($translate);
 * setAllowEmpty(true) for skip validators if value is empty
-* You can specify validators order in array
+* You can specify validators order using array
 
 ```php
 // $validator->isValid($value);
