@@ -2,6 +2,7 @@ Welcome to the common-validators wiki!
 
 - comparedValue
 - arg
+- argument
 - target
 
 эталон
