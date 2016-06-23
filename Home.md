@@ -1,6 +1,8 @@
 Welcome to the common-validators wiki!
 
 - comparedValue
+- arg
+- target
 
 эталон
 - standard
