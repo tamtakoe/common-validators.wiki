@@ -1,7 +1,7 @@
 1. What should be the strict (==/===) default setting for min, max, equal etc. validators
 
-
 ====
+2. What should be compared value name
 
 - comparedValue
 - **arg**
