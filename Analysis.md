@@ -66,7 +66,7 @@ http://framework.zend.com/manual/current/en/index.html#zend-validator
 // $validator->isValid($value);
 true/false
 
-//$validator->getMessages()
+// $validator->getMessages()
 ["The string 'word' is too short; it must be at least 8 characters"]
 ```
 
