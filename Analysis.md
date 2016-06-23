@@ -44,7 +44,7 @@ http://validatejs.org/
 
 # Ruby on Rails
 http://guides.rubyonrails.org/active_record_validations.html
-* Allowes empty if `allow_blank`, `allow_nil` are enabled
+* Allowes empty if `allow_blank`, `allow_nil` are enabled. Blank values are false, '', ' ' (whitespace string), nil, [], and {}. http://api.rubyonrails.org/v4.2/classes/Object.html#method-i-blank-3F
 * Conditional Validation `validates :card_number, presence: true, if:/unless: :paid_with_card?`
 * Custom messages
 
