@@ -98,6 +98,8 @@ https://github.com/symfony/validator/blob/master/Constraints/AbstractComparisonV
 * ? Validators order
 
 ```php
+// http://api.symfony.com/3.1/Symfony/Component/Validator/ConstraintViolation.html
+
 // $errors = $validator->validate($author);
 // (string) $errors; //for debugging
 'The violation message'
