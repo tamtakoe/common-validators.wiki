@@ -27,7 +27,7 @@
 Common
 - custom
 - validate
-- required | presence | empty - validates that the value isn't empty.
+- required | presence | empty
 
 Types
 - object
@@ -72,7 +72,7 @@ Date and time (valid if value is not valid date)
 - maxDate
 - minDate
 - rangeDate
-- equalDate - value is equal specified date (time is ignored)
+- equalDate
 
 Web (valid if value is not string or empty)
 - email
