@@ -63,7 +63,7 @@ http://framework.zend.com/manual/current/en/index.html#zend-validator
 * Zend\Validator\NotEmpty validator (you can change behaviour http://framework.zend.com/manual/current/en/modules/zend.validator.not-empty.html#zend-validator-notempty-types)
 * Converts string to number
 * Translating messages $validator->setTranslator($translate);
-* setAllowEmpty(true) for skip validators if value is empty
+* `setAllowEmpty(true)` to skip validators if value is empty. http://stackoverflow.com/a/14915485
 * You can specify validators order using array http://framework.zend.com/manual/current/en/modules/zend.validator.validator-chains.html
 * Has InputFilter which can filter and/or validate sets of data (it's like transformer) http://framework.zend.com/manual/current/en/modules/zend.input-filter.intro.html
 
