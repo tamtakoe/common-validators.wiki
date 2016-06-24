@@ -81,10 +81,11 @@ http://symfony.com/doc/current/book/validation.html
 * ? Validators order
 
 ```php
-//(string) $errors; //for debugging
+// $errors = $validator->validate($author);
+// (string) $errors; //for debugging
 'The violation message'
 
-//$errors
+// $errors
 [{
     message: 'The violation message',
     messageTemplate: 'The raw violation message',
