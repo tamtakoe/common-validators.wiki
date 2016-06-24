@@ -6,11 +6,11 @@
 
 ====
 
-- [ ] Whether the validator to validate the empty/not exists value?
-
-====
-
-- [ ] Whether the validator to validate the value is not a suitable type?
+- [ ] Whether the validator to validate the empty/not exists values and values are not a suitable type?  
+➕ validators become simpler  
+➕ most of validators return one type of message  
+➕ you don't need to duplicate type or empty validation in every validator  
+➖ you need to combine validators in apllication. In fact type validator becomes mandatory in any situations  
 
 ====
 
