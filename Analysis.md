@@ -65,6 +65,7 @@ http://framework.zend.com/manual/current/en/index.html#zend-validator
 * Translating messages $validator->setTranslator($translate);
 * setAllowEmpty(true) for skip validators if value is empty
 * You can specify validators order using array http://framework.zend.com/manual/current/en/modules/zend.validator.validator-chains.html
+* Has InputFilter which can filter and/or validate sets of data (it's like transformer) http://framework.zend.com/manual/current/en/modules/zend.input-filter.intro.html
 
 ```php
 // $validator->isValid($value);
