@@ -82,6 +82,7 @@ Web (valid if value is not string or empty)
 
 - [x] What should be compared value name?
 
+- rule ?
 - comparedValue
 - **arg**
 - argument
