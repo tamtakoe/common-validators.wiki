@@ -22,6 +22,64 @@
 
 ====
 
+- [ ] What should be validator names?
+
+Common
+- custom
+- validate
+- required | presence | empty - validates that the value isn't empty.
+
+Types
+- object
+- array
+- number
+- integer
+- string
+- date
+- boolean
+- null
+
+Equality (valid if value is empty)
+- equal (strict)
+- confirm (strict)
+
+Numbers (valid if value is not number or empty)
+- max
+- min
+- range (from, to)
+- odd
+- even
+- divisible
+
+Length (valid if value is not string or not array or empty)
+- maxLength
+- minLength
+- rangeLength
+- equalLength
+
+RegExp (valid if value is not string or empty)
+- pattern | format
+
+White and black list (valid if value is empty)
+- inclusion
+- exclusion
+
+Date and time (valid if value is not valid date)
+- maxDateTime
+- minDateTime
+- rangeDateTime
+- equalDateTime
+- maxDate
+- minDate
+- rangeDate
+- equalDate - value is equal specified date (time is ignored)
+
+Web (valid if value is not string or empty)
+- email
+- url (allowLocal)
+
+====
+
 - [x] What should be compared value name?
 
 - comparedValue
