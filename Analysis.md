@@ -77,7 +77,24 @@ true/false
 
 # Simfony 2
 http://symfony.com/doc/current/book/validation.html
-* Allowes empty values (null, '') for length min
+* About empty values
+```php
+false === $value || (empty($value) && '0' != $value) // here [] is blank
+https://github.com/symfony/validator/blob/master/Constraints/NotBlankValidator.php
+
+'' !== $value && null !== $value // here [] is not blank...
+https://github.com/symfony/validator/blob/master/Constraints/BlankValidator.php
+
+null === $value || '' === $value
+https://github.com/symfony/validator/blob/master/Constraints/LengthValidator.php
+
+null === $value || '' === $value
+https://github.com/symfony/validator/blob/master/Constraints/DateValidator.php
+
+null === $value
+https://github.com/symfony/validator/blob/master/Constraints/AbstractComparisonValidator.php
+```
+
 * ? Validators order
 
 ```php
