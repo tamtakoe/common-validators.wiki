@@ -14,18 +14,18 @@
 ➖ you need to combine validators in application. In fact type validator becomes mandatory in most situations  
 ➖ you can miss values of incorrect type as valid  
 
+* Empty/not exists values are invalid, values of not suitable type are invalid  
+➕ one validator for many common situations  
+➕ you never miss incorrect type values  
+➖ validators become complex  
+➖ validators have duplicated logic and messages  
+
 * Empty/not exists values and values are not a suitable type are invalid  
 ➕ one validator for many common situations  
 ➕ you never miss empty or incorrect type values  
 ➖ validators become complex  
 ➖ validators have duplicated logic and messages  
 ➖ you need to set extra flag for validate values which can be an empty
-
-* Empty/not exists values are invalid, values of not suitable type are invalid
-➕ one validator for many common situations  
-➕ you never miss incorrect type values  
-➖ validators become complex  
-➖ validators have duplicated logic and messages  
 
 ====
 
