@@ -6,11 +6,20 @@
 
 ====
 
-- [ ] Whether the validator to validate the empty/not exists values and values are not a suitable type?  
+- [ ] Whether to validate the empty/not exists values and values are not a suitable type?  
+1. Empty/not exists values and values are not a suitable type are valid  
 ➕ validators become simpler  
 ➕ most of validators return one type of message  
 ➕ you don't need to duplicate type or empty validation in every validator  
-➖ you need to combine validators in apllication. In fact type validator becomes mandatory in any situations  
+➖ you need to combine validators in application. In fact type validator becomes mandatory in most situations  
+➖ you can miss values of incorrect type as valid  
+
+2. Empty/not exists values and values are not a suitable type are invalid  
+➕ one validator for many common situations  
+➕ you never miss empty or incorrect type values  
+➖ validators become complex  
+➖ validators have duplicated logic and messages  
+➖ you need to set extra flag for validate values which can be an empty
 
 ====
 
