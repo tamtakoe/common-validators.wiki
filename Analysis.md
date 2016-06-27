@@ -5,7 +5,7 @@ http://validatejs.org/
 * `numericality` validator by default converts strings to number
 * Custom error messages
 * Multiple error formats
-* ? Validators order
+* You can not set guaranteed order of validations
 
 ```js
 //grouped (default)
@@ -48,7 +48,8 @@ http://guides.rubyonrails.org/active_record_validations.html
 * Allowes empty if `allow_blank`, `allow_nil` are enabled. Blank values are false, '', ' ' (whitespace string), nil, [], and {}. http://api.rubyonrails.org/v4.2/classes/Object.html#method-i-blank-3F
 * Conditional Validation `validates :card_number, presence: true, if:/unless: :paid_with_card?`
 * Custom messages
-* ? Validators order
+* You can set order of validations
+http://guides.rubyonrails.org/v3.2.9/active_record_validations_callbacks.html #6.2
 
 ```rb
 person.errors.messages
@@ -66,6 +67,8 @@ http://framework.zend.com/manual/current/en/index.html#zend-validator
 * `$input->setAllowEmpty(true)` to skip validators if value is empty. You can't allow empty values for validators. http://stackoverflow.com/a/14915485, https://github.com/zendframework/zend-inputfilter/blob/master/src/Input.php#L387
 * You can specify validators order using array http://framework.zend.com/manual/current/en/modules/zend.validator.validator-chains.html
 * Has InputFilter which can filter and/or validate sets of data (it's like transformer) http://framework.zend.com/manual/current/en/modules/zend.input-filter.intro.html
+* You can set order of validations
+http://framework.zend.com/manual/current/en/modules/zend.validator.validator-chains.html
 
 ```php
 // $validator->isValid($value);
@@ -95,7 +98,8 @@ null === $value
 https://github.com/symfony/validator/blob/master/Constraints/AbstractComparisonValidator.php
 ```
 
-* ? Validators order
+* You can set order of validations (not by default)
+https://github.com/symfony/symfony/issues/3112
 
 ```php
 // http://api.symfony.com/3.1/Symfony/Component/Validator/ConstraintViolation.html
@@ -122,6 +126,7 @@ https://github.com/symfony/validator/blob/master/Constraints/AbstractComparisonV
 # Bean validation (Java)
 http://docs.jboss.org/hibernate/beanvalidation/spec/1.1/api/
 * null element is valid for many validators
+* You can set order of validations by using validation groups and group sequences. 
 
 ```java
 //returns
