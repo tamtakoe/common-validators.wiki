@@ -21,6 +21,12 @@
 ➖ validators have duplicated logic and messages  
 ➖ you need to set extra flag for validate values which can be an empty
 
+* Empty/not exists values are invalid, values of not suitable type are invalid
+➕ one validator for many common situations  
+➕ you never miss incorrect type values  
+➖ validators become complex  
+➖ validators have duplicated logic and messages  
+
 ====
 
 - [ ] How to validate incorrect type/empty values in other validators (use this.validatorName or [validator1, validator2] format)
