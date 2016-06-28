@@ -58,9 +58,9 @@ Equality (valid if value is empty)
 - confirm (strict)
 
 Numbers (valid if value is not number or empty)
-- max
-- min
-- range (from, to)
+- max (inclusive=true)
+- min (inclusive=true)
+- range (from, to, inclusive=true, fromInclusive=true, toInclusive=true)
 - odd
 - even
 - divisible
