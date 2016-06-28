@@ -7,25 +7,28 @@
 ====
 
 - [ ] Whether to validate the empty/not exists values and values are not a suitable type?  
-* Empty/not exists values and values are not a suitable type are valid  
+* Empty/not_exists values and values are not a suitable type are valid  
 ➕ validators become simpler  
 ➕ most of validators return one type of message  
 ➕ you don't need to duplicate type or empty validation in every validator  
+➕ order of validators doesn't important  
 ➖ you need to combine validators in application. In fact type validator becomes mandatory in most situations  
 ➖ you can miss values of incorrect type as valid  
 
-* Empty/not exists values are invalid, values of not suitable type are invalid  
+* Empty/not_exists values are valid, values of not suitable type are invalid  
 ➕ one validator for many common situations  
 ➕ you never miss incorrect type values  
 ➖ validators become complex  
 ➖ validators have duplicated logic and messages  
+➖ validators like `length` return error 'must be a string or an array', but generally you have specific type and you need specific error (f.e. 'must be a string'). That is why you need special 'string' validator before
 
-* Empty/not exists values and values are not a suitable type are invalid  
+* Empty/not_exists values and values are not a suitable type are invalid  
 ➕ one validator for many common situations  
 ➕ you never miss empty or incorrect type values  
 ➖ validators become complex  
 ➖ validators have duplicated logic and messages  
 ➖ you need to set extra flag for validate values which can be an empty
+➖ validators like `length` return error 'must be a string or an array', but generally you have specific type and you need specific error (f.e. 'must be a string'). That is why you need special 'string' validator before
 
 ====
 
