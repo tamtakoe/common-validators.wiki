@@ -27,7 +27,7 @@
 ➕ you never miss empty or incorrect type values  
 ➖ validators become complex  
 ➖ validators have duplicated logic and messages  
-➖ you need to set extra flag for validate values which can be an empty
+➖ you need to set extra flag for validate values which can be an empty  
 ➖ validators like `length` return error 'must be a string or an array', but generally you have specific type and you need specific error (f.e. 'must be a string'). That is why you need special `string` validator before
 
 ====
