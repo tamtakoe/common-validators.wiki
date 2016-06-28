@@ -65,7 +65,7 @@ Numbers (valid if value is not number or empty)
 - even
 - divisible
 
-Length (valid if value is not string or not array or empty)
+Length (valid if value is not string or not array or empty, inclusive isn't necessary bekause length is integer)
 - maxLength
 - minLength
 - rangeLength
