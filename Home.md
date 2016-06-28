@@ -2,10 +2,6 @@
 
 ====
 
-- [ ] Which validators should be in library?
-
-====
-
 - [ ] Whether to validate the empty/not exists values and values are not a suitable type?  
 * Empty/not_exists values and values are not a suitable type are valid  
 ➕ validators become simpler  
@@ -40,7 +36,7 @@
 
 ====
 
-- [ ] What should be validator names?
+- [ ] Which validators should be in library and What should be validator names and params?
 
 Common
 - custom
