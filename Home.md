@@ -18,9 +18,8 @@
 ➕ order of validators doesn't important  
 ➖ you need to combine validators in application. In fact type validator becomes mandatory in most situations  
 ➖ you can miss values of incorrect type as valid, but it will be not important for reducible types  
-//Validate.js  
-//Angular 1: `return ctrl.$isEmpty(viewValue) || viewValue.length >= minlength;`  
-//Angular 2: `if (isPresent(Validators.required(control))) return null;`  
+  * Angular 1: `return ctrl.$isEmpty(viewValue) || viewValue.length >= minlength;`  
+  * Angular 2: `if (isPresent(Validators.required(control))) return null;`  
 
 * Empty/not_exists values are valid, values of not suitable type are invalid  
 ➕ one validator for many common situations  
@@ -28,6 +27,7 @@
 ➖ validators become complex  
 ➖ validators have duplicated logic and messages  
 ➖ validators like `length` return error 'must be a string or an array', but generally you have specific type and you need specific error (f.e. 'must be a string'). That is why you need special `string` validator before
+  * Validate.js: if (v.isEmpty(value)) { return; }  
 
 * Empty/not_exists values and values are not a suitable type are invalid  
 ➕ one validator for many common situations  
