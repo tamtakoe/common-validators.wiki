@@ -27,7 +27,7 @@
 ➖ validators become complex  
 ➖ validators have duplicated logic and messages  
 ➖ validators like `length` return error 'must be a string or an array', but generally you have specific type and you need specific error (f.e. 'must be a string'). That is why you need special `string` validator before
-  * Validate.js: if (v.isEmpty(value)) { return; }  
+  * Validate.js: `if (v.isEmpty(value)) { return; }`  
 
 * Empty/not_exists values and values are not a suitable type are invalid  
 ➕ one validator for many common situations  
