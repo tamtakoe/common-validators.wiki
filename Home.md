@@ -11,8 +11,7 @@
 ➖ you need to combine validators in application. In fact type validator becomes mandatory in most situations  
 ➖ you can miss values of incorrect type as valid  
 
-- [ ] Whether to validate the empty/not exists values and convert value to correct type or to default value?  
-* Empty/not_exists values and values are not a suitable type are valid  
+* Empty/not_exists values are valid. Values converts to correct type or to default value  
 ➕ validators become simpler  
 ➕ most of validators return one type of message  
 ➕ you don't need to duplicate type or empty validation in every validator  
