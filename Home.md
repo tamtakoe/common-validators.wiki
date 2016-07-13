@@ -11,6 +11,18 @@
 ➖ you need to combine validators in application. In fact type validator becomes mandatory in most situations  
 ➖ you can miss values of incorrect type as valid  
 
+- [ ] Whether to validate the empty/not exists values and convert value to correct type or to default value?  
+* Empty/not_exists values and values are not a suitable type are valid  
+➕ validators become simpler  
+➕ most of validators return one type of message  
+➕ you don't need to duplicate type or empty validation in every validator  
+➕ order of validators doesn't important  
+➖ you need to combine validators in application. In fact type validator becomes mandatory in most situations  
+➖ you can miss values of incorrect type as valid, but it will be not important for reducible types  
+//Validate.js
+//Angular 1: `return ctrl.$isEmpty(viewValue) || viewValue.length >= minlength;`  
+//Angular 2: `if (isPresent(Validators.required(control))) return null;`  
+
 * Empty/not_exists values are valid, values of not suitable type are invalid  
 ➕ one validator for many common situations  
 ➕ you never miss incorrect type values  
