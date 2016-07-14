@@ -19,7 +19,7 @@
 ➕ order of validators doesn't important  
 ➖ you need to combine validators in application. In fact type validator becomes mandatory in most situations  
 ➖ you can miss values of incorrect type as valid, but it will be not important for reducible types  
-  * Angular 1: `return ctrl.$isEmpty(viewValue) || viewValue.length >= minlength;`  
+  * Angular 1: `minlength = toInt(value) || 0; ctrl.$isEmpty(viewValue) || viewValue.length >= minlength;`  
   * ZF2 validator if setAllowEmpty=true (Converts string to number)
   * Simfony 2 validator. Throw exception if type is not convertible
 
