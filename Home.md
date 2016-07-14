@@ -3,7 +3,7 @@
 ====
 
 - [ ] Whether to validate the empty/not exists values and values are not a suitable type?  
-* Empty/not_exists values and values are not a suitable type are valid  
+* Empty/not_exists - **valid**, incorrect type - **valid**  
 ➕ validators become simpler  
 ➕ most of validators return one type of message  
 ➕ you don't need to duplicate type or empty validation in every validator  
@@ -12,7 +12,7 @@
 ➖ you can miss values of incorrect type as valid  
   * Angular 2: `if (isPresent(Validators.required(control))) return null;`. e.g. number + minLength validator = valid 
 
-* Empty/not_exists values are valid. Values converts to correct type or to default value  
+* Empty/not_exists - **valid**, incorrect type - **converts to correct type**   
 ➕ validators become simpler  
 ➕ most of validators return one type of message  
 ➕ you don't need to duplicate type or empty validation in every validator  
@@ -23,7 +23,7 @@
   * ZF2 validator if setAllowEmpty=true (Converts string to number)
   * Simfony 2 validator. Throw exception if type is not convertible
 
-* Empty/not_exists values are valid, values of not suitable type are invalid  
+* Empty/not_exists - **valid**, incorrect type - **invalid**  
 ➕ one validator for many common situations  
 ➕ you never miss incorrect type values  
 ➖ validators become complex  
@@ -33,7 +33,7 @@
   * Ruby on Rails validator if allow_blank, allow_nil are true
   * Java Bean validator (null element is valid for many validators)
 
-* Empty/not_exists values and values are not a suitable type are invalid  
+* Empty/not_exists - **invalid**, incorrect type - **invalid**  
 ➕ one validator for many common situations  
 ➕ you never miss empty or incorrect type values  
 ➖ validators become complex  
