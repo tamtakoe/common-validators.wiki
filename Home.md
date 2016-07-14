@@ -10,7 +10,7 @@
 ➕ order of validators doesn't important  
 ➖ you need to combine validators in application. In fact type validator becomes mandatory in most situations  
 ➖ you can miss values of incorrect type as valid  
-  * Angular 2: `if (isPresent(Validators.required(control))) return null;`  
+  * Angular 2: `if (isPresent(Validators.required(control))) return null;`. e.g. numbers + minLength validator = valid 
 
 * Empty/not_exists values are valid. Values converts to correct type or to default value  
 ➕ validators become simpler  
