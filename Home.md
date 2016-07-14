@@ -20,6 +20,8 @@
 ➖ you need to combine validators in application. In fact type validator becomes mandatory in most situations  
 ➖ you can miss values of incorrect type as valid, but it will be not important for reducible types  
   * Angular 1: `return ctrl.$isEmpty(viewValue) || viewValue.length >= minlength;`  
+  * ZF2 validator if setAllowEmpty=true (Converts string to number)
+  * Simfony 2 validator. Throw exception if type is not convertible
 
 * Empty/not_exists values are valid, values of not suitable type are invalid  
 ➕ one validator for many common situations  
@@ -28,6 +30,8 @@
 ➖ validators have duplicated logic and messages  
 ➖ validators like `length` return error 'must be a string or an array', but generally you have specific type and you need specific error (f.e. 'must be a string'). That is why you need special `string` validator before
   * Validate.js: `if (v.isEmpty(value)) { return; } if(!v.isNumber(length)) { return "has an incorrect length"; }`  
+  * Ruby on Rails validator if allow_blank, allow_nil are true
+  * Java Bean validator (null element is valid for many validators)
 
 * Empty/not_exists values and values are not a suitable type are invalid  
 ➕ one validator for many common situations  
@@ -36,6 +40,8 @@
 ➖ validators have duplicated logic and messages  
 ➖ you need to set extra flag for validate values which can be an empty  
 ➖ validators like `length` return error 'must be a string or an array', but generally you have specific type and you need specific error (f.e. 'must be a string'). That is why you need special `string` validator before
+  * Ruby on Rails validator by default
+  * ZF2 validator by default
 
 ====
 
