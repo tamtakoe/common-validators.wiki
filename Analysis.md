@@ -43,6 +43,11 @@ http://validatejs.org/
 }
 ```
 
+# Ember Validations
+https://github.com/DockYard/ember-validations
+* Allowes empty if `allowBlank` for each validators is enabled. Blank values are false
+* Presence validates the property has a value that is not null, undefined, or ''
+
 # Ruby on Rails
 http://guides.rubyonrails.org/active_record_validations.html
 * Allowes empty if `allow_blank`, `allow_nil` are enabled. Blank values are false, '', ' ' (whitespace string), nil, [], and {}. http://api.rubyonrails.org/v4.2/classes/Object.html#method-i-blank-3F
