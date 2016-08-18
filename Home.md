@@ -2,7 +2,7 @@
 
 ====
 
-- [ ] Whether to validate the empty/not exists values and values are not a suitable type?  
+- [X] Whether to validate the empty/not exists values and values are not a suitable type?  
 * Empty/not_exists - **valid**, incorrect type - **valid**  
 ➕ validators become simpler  
 ➕ most of validators return one type of message  
@@ -12,7 +12,7 @@
 ➖ you can miss values of incorrect type as valid  
   * Angular 2: `if (isPresent(Validators.required(control))) return null;`. e.g. number + minLength validator = valid 
 
-* Empty/not_exists - **valid**, incorrect type - **converts to correct type**   
+* Empty/not_exists - **valid**, incorrect type - **converts to correct type** `[🗸]`   
 ➕ validators become simpler  
 ➕ most of validators return one type of message  
 ➕ you don't need to duplicate type or empty validation in every validator  
@@ -115,7 +115,7 @@ Web (valid if value is not string or empty)
 
 - rule ?
 - comparedValue
-- **arg**
+- **arg** `[🗸]`
 - argument
 - target
 
