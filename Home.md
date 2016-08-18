@@ -53,7 +53,7 @@
 
 ====
 
-- [ ] Behavior of required type validators
+- [X] Behavior of required type validators
 
 |                     | undefined | null | NaN | true | false | 0/ "0" | 1   | ""/ " " | {} | [] |
 | ------------------- |:---------:|:----:|:---:|:----:|:-----:|:------:|:---:|:-------:|:--:|:--:|
