@@ -55,10 +55,10 @@
 
 - [ ] Behavior of required type validators
 
-|                     | undefined | null | NaN | true | false | 0/"0" | 1  | "" / " " | {} | [] |
-| ------------------- |:---------:| ----:| ---:| ----:| -----:| -----:| --:| --------:| --:| --:|
-| required            | +         | +    | +   |      |       |       |    | +        | +  | +  |
-| notEmpty            |           | +    | +   |      |       |       |    | +        | +  | +  |
+|                     | undefined | null | NaN | true | false | 0 ("0") | 1  | "" (" ") | {} | [] |
+| ------------------- |:---------:| ----:| ---:| ----:| -----:| -------:| --:| --------:| --:| --:|
+| required            | +         | +    | +   |      |       |         |    | +        | +  | +  |
+| notEmpty            |           | +    | +   |      |       |         |    | +        | +  | +  |
 
 * `JSON.stringify(NaN) === "null"`
 * `notEmpty` is useful for PATCH-requests
