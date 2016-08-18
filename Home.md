@@ -60,8 +60,8 @@
 | required            | +         | +    | +   |      |       |    |     |    | +  | +   | +  | +  |
 | notEmpty            |           | +    | +   |      |       |    |     |    | +  | +   | +  | +  |
 
-`JSON.stringify(NaN) === "null"`
-`notEmpty` is useful for PATCH-requests
+* `JSON.stringify(NaN) === "null"`
+* `notEmpty` is useful for PATCH-requests
 
 ====
 
