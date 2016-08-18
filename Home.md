@@ -63,6 +63,7 @@
 * `JSON.stringify(NaN) === "null"`
 * `notEmpty` is useful for PATCH-requests
 * for `0` checking more logical to use min-validator
+* in other cases you can use type-checking
 
 ====
 
