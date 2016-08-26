@@ -1,4 +1,5 @@
-- [ ] Do we need sometimes to specify validators order? Should we break validation chain if some validation fails?
+- [X] Do we need sometimes to specify validators order? Should we break validation chain if some validation fails?  
+- **validators should not depend on their order**
 
 ====
 
@@ -45,11 +46,13 @@
 
 ====
 
-- [ ] How to validate incorrect type/empty values in other validators (use this.validatorName or [validator1, validator2] format)
+- [X] How to validate incorrect type/empty values in other validators (use this.validatorName or [validator1, validator2] format)  
+- **both ways**
 
 ====
 
-- [ ] What should be the strict (==/===) default setting for min, max, equal etc. validators?
+- [X] What should be the strict (==/===) default setting for min, max, equal etc. validators?  
+- **no strict**. You can set type if you need strict checking
 
 ====
 
@@ -68,12 +71,13 @@
 
 ====
 
-- [ ] Which validators should be in library and What should be validator names and params?
+- [X] Which validators should be in library and What should be validator names and params?
 
 Common
 - custom
 - validate
-- required | presence | empty
+- required | presence
+- notEmpty
 
 Types
 - object
@@ -84,6 +88,8 @@ Types
 - date
 - boolean
 - null
+- function
+- type
 
 Equality (valid if value is empty)
 - equal (strict)
@@ -122,7 +128,7 @@ Date and time (valid if value is not valid date)
 
 Web (valid if value is not string or empty)
 - email
-- url (allowLocal)
+- url (allowLocal, protocol)
 
 ====
 
